@@ -154,6 +154,19 @@ For updates without doing this by hand, add this repository to
 
 Questions, ideas, or just saying hello: the wander the dev Discord, <https://discord.gg/UMW8yJg7dQ>
 
+## Where it comes from
+
+Handset began as a fork of [Fossify Phone](https://github.com/FossifyOrg/Phone) (GPL-3.0), at its
+1.11.1 release, and its history is kept in this repository. From it come the way calls are kept
+and acted on while they last (its CallManager, itself inspired by
+[call_manage](https://github.com/Chooloo/call_manage)), the in-call service, the call
+notification and its buttons, the keypad's tones, the grouping of calls in a row in Recents,
+and its call screener and block-list file format, from
+[Fossify Commons](https://github.com/FossifyOrg/Commons). The missed-call notification follows
+AOSP's MissedCallNotifier (Apache-2.0).
+Its screens and its shared library were replaced: the screens are Mudita's MMD, drawn to sit
+beside Connections and the Kompakt's own Phone app.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE).
@@ -172,16 +185,3 @@ You should have received a copy of the GNU General Public License along with thi
 not, see <https://www.gnu.org/licenses/>.
 
 Icons are from Material Symbols, Apache 2.0, or drawn on their grid.
-
-## Where it comes from
-
-Handset began as a fork of [Fossify Phone](https://github.com/FossifyOrg/Phone) (GPL-3.0), at its
-1.11.1 release, and its history is kept in this repository. From it come the way calls are kept
-and acted on while they last (its CallManager, itself inspired by
-[call_manage](https://github.com/Chooloo/call_manage)), the in-call service, the call
-notification and its buttons, the keypad's tones, the grouping of calls in a row in Recents,
-and its call screener and block-list file format, from
-[Fossify Commons](https://github.com/FossifyOrg/Commons). The missed-call notification follows
-AOSP's MissedCallNotifier (Apache-2.0).
-Its screens and its shared library were replaced: the screens are Mudita's MMD, drawn to sit
-beside Connections and the Kompakt's own Phone app.
